@@ -38,5 +38,13 @@
     },
     "installLocation": "/home/tenzin/.claude/plugins/marketplaces/cursor-plugins",
     "lastUpdated": "2026-11-18T05:03:42.959Z"
+  },
+  "greenroom": {
+    "source": {
+      "source": "github",
+      "repo": "greenroom-robotics/claude-plugins"
+    },
+    "installLocation": "/home/tenzin/.claude/plugins/marketplaces/greenroom",
+    "lastUpdated": "2026-11-25T04:29:59.360Z"
   }
 }

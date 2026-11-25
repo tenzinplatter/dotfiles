@@ -54,7 +54,8 @@
     "mattpocock-skills@claude-plugins-official": false,
     "pen@pen-local": true,
     "pstack@cursor-plugins": true,
-    "linear@anthropic-plugin-directory": true
+    "linear@anthropic-plugin-directory": true,
+    "pixi@greenroom": true
   },
   "extraKnownMarketplaces": {
     "ponytail": {
@@ -79,6 +80,12 @@
       "source": {
         "source": "github",
         "repo": "cursor/plugins"
+      }
+    },
+    "greenroom": {
+      "source": {
+        "source": "github",
+        "repo": "greenroom-robotics/claude-plugins"
       }
     }
   },
