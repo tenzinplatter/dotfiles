@@ -174,11 +174,11 @@
     "linear@anthropic-plugin-directory": [
       {
         "scope": "user",
-        "installPath": "/home/tenzin/.claude/plugins/cache/anthropic-plugin-directory/linear/6985b2d88dc0-8d68c977",
-        "version": "6985b2d88dc0-8d68c977",
+        "installPath": "/home/tenzin/.claude/plugins/cache/anthropic-plugin-directory/linear/0fbfda5a91f4-8d68c977",
+        "version": "0fbfda5a91f4-8d68c977",
         "installedAt": "2026-11-23T22:52:48.315Z",
-        "lastUpdated": "2026-11-25T00:04:59.903Z",
-        "gitCommitSha": "6985b2d88dc08b4a0d202f5f0301f02e360b9cb1",
+        "lastUpdated": "2026-11-29T22:26:39.486Z",
+        "gitCommitSha": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
         "directoryRepositoryKey": "github.com/anthropics/claude-plugins-official#external_plugins/linear"
       }
     ],
