@@ -78,3 +78,10 @@ type = "popup"
 command = "pen --popup"
 width = "90%"
 height = "90%"
+
+# copy_on_select puts the highlight on the clipboard
+[[keys.command]]
+key = "prefix+o"
+type = "shell"
+command = 'setsid -f xdg-open "$(wl-paste --no-newline)" >/dev/null 2>&1'
+description = "xdg-open selected text"
