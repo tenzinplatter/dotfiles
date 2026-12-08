@@ -159,7 +159,11 @@
         "version": "0.15.43",
         "installedAt": "2026-11-18T05:03:47.134Z",
         "lastUpdated": "2026-11-18T05:03:47.134Z",
-        "gitCommitSha": "93b916d4a1e806507e22f4716b352fa91f2b227e"
+        "gitCommitSha": "93b916d4a1e806507e22f4716b352fa91f2b227e",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./harness/pstack/claude-code"
+        }
       },
       {
         "scope": "project",
@@ -168,7 +172,11 @@
         "version": "0.15.43",
         "installedAt": "2026-11-18T06:22:14.362Z",
         "lastUpdated": "2026-11-18T06:22:14.362Z",
-        "gitCommitSha": "93b916d4a1e806507e22f4716b352fa91f2b227e"
+        "gitCommitSha": "93b916d4a1e806507e22f4716b352fa91f2b227e",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./harness/pstack/claude-code"
+        }
       }
     ],
     "linear@anthropic-plugin-directory": [
@@ -179,7 +187,11 @@
         "installedAt": "2026-11-23T22:52:48.315Z",
         "lastUpdated": "2026-12-08T04:11:36.139Z",
         "gitCommitSha": "c089d18a459b7dbe7f9bef0b72051eff412c5f80",
-        "directoryRepositoryKey": "github.com/anthropics/claude-plugins-official#external_plugins/linear"
+        "directoryRepositoryKey": "github.com/anthropics/claude-plugins-official#external_plugins/linear",
+        "entryDeclarations": {
+          "strict": true,
+          "sourceIsExternal": true
+        }
       }
     ],
     "pixi@greenroom": [
@@ -189,7 +201,11 @@
         "version": "0.1.0",
         "installedAt": "2026-11-25T04:30:01.231Z",
         "lastUpdated": "2026-11-25T04:30:01.231Z",
-        "gitCommitSha": "282f0ec440186a19d04d0c3d931e135621194634"
+        "gitCommitSha": "282f0ec440186a19d04d0c3d931e135621194634",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./plugins/pixi"
+        }
       }
     ]
   }
