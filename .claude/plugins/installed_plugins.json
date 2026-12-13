@@ -87,11 +87,15 @@
       {
         "scope": "project",
         "projectPath": "/home/tenzin/.dotfiles",
-        "installPath": "/home/tenzin/.claude/plugins/cache/claude-plugins-official/frontend-design/58267944f921",
-        "version": "58267944f921",
+        "installPath": "/home/tenzin/.claude/plugins/cache/claude-plugins-official/frontend-design/1.1.1",
+        "version": "1.1.1",
         "installedAt": "2026-10-14T05:30:06.548Z",
-        "lastUpdated": "2026-10-26T08:47:22.549Z",
-        "gitCommitSha": "58267944f92187b7d6a1c822165c96c81c864806"
+        "lastUpdated": "2026-12-13T22:33:17.186Z",
+        "gitCommitSha": "c976f697a0dd000000005946d94db155745cef92",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./plugins/frontend-design"
+        }
       }
     ],
     "ponytail@ponytail": [
@@ -187,11 +191,11 @@
         "installedAt": "2026-11-23T22:52:48.315Z",
         "lastUpdated": "2026-12-13T22:30:35.535Z",
         "gitCommitSha": "c976f697a0dd0ea98e9836908c6954f490674239",
-        "directoryRepositoryKey": "github.com/anthropics/claude-plugins-official#external_plugins/linear",
         "entryDeclarations": {
           "strict": true,
           "sourceIsExternal": true
-        }
+        },
+        "directoryRepositoryKey": "github.com/anthropics/claude-plugins-official#external_plugins/linear"
       }
     ],
     "pixi@greenroom": [
