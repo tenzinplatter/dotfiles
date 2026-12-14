@@ -3,10 +3,10 @@ import re
 import shlex
 import subprocess
 import sys
-from pathlib import Path
 
 ORG = "greenroom-robotics/"
 TAG = re.compile(r"\[sc-(\d+|none)\]")
+TITLE_FLAGS = ("--title", "-t")
 
 
 def git(cwd: str, *args: str) -> str:
@@ -14,16 +14,29 @@ def git(cwd: str, *args: str) -> str:
     return result.stdout.strip()
 
 
-def body_file(command: str, cwd: str) -> str:
+def pr_title(command: str) -> str:
     try:
         tokens = shlex.split(command)
     except ValueError:
         return ""
-    for flag in ("--body-file", "-F"):
-        if flag in tokens[:-1]:
-            path = Path(cwd, tokens[tokens.index(flag) + 1])
-            return path.read_text() if path.is_file() else ""
+    for i, token in enumerate(tokens):
+        if token in TITLE_FLAGS and i + 1 < len(tokens):
+            return tokens[i + 1]
+        if token.startswith("--title="):
+            return token.removeprefix("--title=")
     return ""
+
+
+def story_hint(cwd: str) -> str:
+    branch = git(cwd, "branch", "--show-current")
+    if match := re.search(r"sc-(\d+)", branch):
+        return f"Branch '{branch}' names story sc-{match.group(1)}: put [sc-{match.group(1)}] in the title and retry."
+    return (
+        "Find the story: use the Shortcut MCP to list stories in the active Platform team iteration(s) "
+        "and match against this branch and its changes. If none clearly match, ask the user with "
+        "AskUserQuestion for the story id. Then put [sc-<id>] in the title and retry. "
+        "If the user says there is no story, use [sc-none]."
+    )
 
 
 def main() -> None:
@@ -34,20 +47,16 @@ def main() -> None:
         return
     if ORG not in command and ORG not in git(cwd, "remote", "get-url", "origin"):
         return
-    if TAG.search(command) or TAG.search(body_file(command, cwd)):
+    if TAG.search(pr_title(command)):
         return
 
-    branch = git(cwd, "branch", "--show-current")
-    if match := re.search(r"sc-(\d+)", branch):
-        hint = f"Branch '{branch}' names story sc-{match.group(1)}: add [sc-{match.group(1)}] to the PR body and retry."
-    else:
-        hint = (
-            "Find the story: use the Shortcut MCP to list stories in the active Platform team iteration(s) "
-            "and match against this branch and its changes. If none clearly match, ask the user with "
-            "AskUserQuestion for the story id. Then add [sc-<id>] to the PR body and retry. "
-            "If the user says there is no story, use [sc-none]."
-        )
-    print(f"greenroom-robotics PRs must reference a Shortcut story via [sc-<id>] in the body. {hint}", file=sys.stderr)
+    print(
+        "greenroom-robotics PRs must name their Shortcut story in an explicit --title, after the "
+        "conventional prefix, e.g. 'fix(ci): [sc-123] ...'. Shortcut only links a PR from its title; "
+        "a bare [sc-123] in the body is just a mention (use [link sc-123] there for other stories). "
+        f"{story_hint(cwd)}",
+        file=sys.stderr,
+    )
     sys.exit(2)
 
 
