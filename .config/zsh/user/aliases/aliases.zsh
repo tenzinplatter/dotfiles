@@ -30,7 +30,6 @@ alias gdb="gdb --tui"
 alias cx="chmod u+x"
 alias ff="pokego -r 1 --no-title | fastfetch --file-raw -"
 alias c="clear"
-alias cat='bat'
 alias mk="make"
 alias cc="clang"
 alias p='python'
