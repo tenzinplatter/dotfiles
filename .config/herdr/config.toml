@@ -76,8 +76,8 @@ description = "Vim-aware pane right"
 key = "prefix+a"
 type = "popup"
 command = "pen --popup"
-width = "90%"
-height = "90%"
+width = "100%"
+height = "100%"
 
 # copy_on_select puts the highlight on the clipboard
 [[keys.command]]
