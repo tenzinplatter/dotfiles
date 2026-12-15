@@ -186,16 +186,16 @@
     "linear@anthropic-plugin-directory": [
       {
         "scope": "user",
-        "installPath": "/home/tenzin/.claude/plugins/cache/anthropic-plugin-directory/linear/c976f697a0dd-8d68c977",
-        "version": "c976f697a0dd-8d68c977",
+        "installPath": "/home/tenzin/.claude/plugins/cache/anthropic-plugin-directory/linear/13c93bde72a6-8d68c977",
+        "version": "13c93bde72a6-8d68c977",
         "installedAt": "2026-11-23T22:52:48.315Z",
-        "lastUpdated": "2026-12-13T22:30:35.535Z",
-        "gitCommitSha": "c976f697a0dd0ea98e9836908c6954f490674239",
+        "lastUpdated": "2026-12-15T03:04:09.580Z",
+        "gitCommitSha": "13c93bde72a6e3b1d001eab1bec73f9177f4fe1c",
+        "directoryRepositoryKey": "github.com/anthropics/claude-plugins-official#external_plugins/linear",
         "entryDeclarations": {
           "strict": true,
           "sourceIsExternal": true
-        },
-        "directoryRepositoryKey": "github.com/anthropics/claude-plugins-official#external_plugins/linear"
+        }
       }
     ],
     "pixi@greenroom": [
