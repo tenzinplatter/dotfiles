@@ -62,7 +62,7 @@ When I ask you to "sdoc it" (or open/show me a `.md`), default to `sdoc bridge f
 
 ### Issue tracker
 
-Shortcut (Platform team, Engineering workflow, epics), with arc for local notes/todos. See `~/.claude/agents-config/issue-tracker.md`.
+Shortcut (Platform team, Engineering workflow, epics). See `~/.claude/agents-config/issue-tracker.md`.
 
 ### Domain docs
 

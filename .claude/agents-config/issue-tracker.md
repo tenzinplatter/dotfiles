@@ -1,6 +1,6 @@
-# Issue tracker: Shortcut + arc
+# Issue tracker: Shortcut
 
-Work is tracked in Shortcut via the Shortcut MCP (`mcp__shortcut__*`). Local working state lives in arc via the arc MCP (`mcp__arc__*`).
+Work is tracked in Shortcut via the Shortcut MCP (`mcp__shortcut__*`).
 
 ## Shortcut
 
@@ -21,7 +21,7 @@ Work is tracked in Shortcut via the Shortcut MCP (`mcp__shortcut__*`). Local wor
 
 ### Branches
 
-Name every branch for a story with the Shortcut branch name from `stories-get-branch-name`. Shortcut and arc link the branch to the story by this name. Don't invent branch names for story work.
+Name every branch for a story with the Shortcut branch name from `stories-get-branch-name`. Shortcut links the branch to the story by this name. Don't invent branch names for story work.
 
 ## When a skill says "publish to the issue tracker"
 
@@ -29,16 +29,7 @@ Create a Shortcut story under the relevant Platform epic.
 
 ## When a skill says "fetch the relevant ticket"
 
-`stories-get-by-id`, or `mcp__arc__current_story` (with `cwd`) to resolve the story from the git branch.
-
-## arc (local tracking)
-
-Keep arc up to date during every session:
-
-- **Start of session**: `current_story` with `cwd` to load the story note, recent handoffs and open todos.
-- **During work**: `append_note` for context worth keeping, `add_todo` for follow-ups (scoped to the repo via `cwd`, or `global: true`).
-- **At milestones and before ending**: `log_session` with done / state / next / open questions.
-- New story-linked context goes in `create_story_note`, not a free-floating note.
+`stories-get-by-id`.
 
 ## Wayfinding operations
 
