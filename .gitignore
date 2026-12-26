@@ -15,3 +15,7 @@ docs/superpowers
 .config/nvim/lua/plugins/dankcolors.lua
 .config/wezterm/colors/dank-theme.toml
 .config/zed/themes/dank-zed-theme.json
+.config/nvim/colors/dms.lua
+.config/nvim/lua/lualine/themes/dms.lua
+.config/niri/config.kdl.backup*
+*~
